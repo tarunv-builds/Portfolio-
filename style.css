@@ -114,13 +114,18 @@ nav a{
     padding: 20px;
     border-radius: 12px;
     background: rgb(20, 20, 20);
-    margin:40px;
+    margin:20px;
 }
 
 .person1{
     padding: 20px;
     border-radius: 12px;
     background: rgb(20, 20, 20);
+    margin: 20px;
+}
+
+.person1 img{
+    width: 500px;
 }
 
 .person img{
@@ -131,4 +136,45 @@ nav a{
 }
 #codingtrain{
     width:400px;
+}
+#facevideo{
+    width:200px;
+    margin: 10px;
+    
+}
+#transvideo{
+    width:200px;
+    margin: 10px;
+}
+
+.daniel{
+    display: grid;
+    grid-template-columns: 1fr 1fr;   
+    gap: 20px;
+   
+}
+.daniel1{
+    margin: 80px 10px;
+    
+}
+.daniel2{
+    margin: 40px 0px 0px 0px ;
+}
+.person1_1{
+    display: grid;
+    grid-template-columns: 1fr 1fr;   
+    gap: 20px;
+}
+
+.person1_1_1{
+    margin: 20px;
+}
+.person1_1_2 img{
+    max-width: 400px;
+    justify-self: end;
+    margin: 0px 0px 0px 50px;
+}
+
+.person2 img{
+    width: 400px;
 }
