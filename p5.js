@@ -38,13 +38,14 @@ function setup() {
 function draw() {
 //   background(0, 0);
   clear();
+  
 
   // Heat source at the bottom
   for (let x = 0; x < COLS; x++) {
-    fire[ROWS - 1][x] = random(5, 8);
+    fire[ROWS-1][x] = floor(random(5, 8));
   }
 
-  //heat flow (upwards)
+  //heat flow upwards and side ways
   for (let y = 0; y < ROWS - 1; y++) {
     for (let x = 0; x < COLS; x++) {
 
@@ -52,7 +53,7 @@ function draw() {
 
       let cooling = floor(random(0, 3));
 
-      let spread = floor(random(-1, 2));
+      let spread = floor(random(-1,2));
 
       let newX = constrain(x + spread, 0, COLS - 1);
 
@@ -64,9 +65,8 @@ function draw() {
   for (let y = 0; y < ROWS; y++) {
     for (let x = 0; x < COLS; x++) {
         
-      let value = floor(fire[y][x]);
+      let value = fire[y][x];
 
-      value = constrain(value, 0, 7);
       if(value == 0){continue;}    //so that it doesnt draw any dark pixels, we can look into the background
 
       let c = palette[value];
@@ -74,12 +74,7 @@ function draw() {
       noStroke();
       fill(c[0], c[1], c[2]);
 
-      rect(
-        x * PIXEL,
-        y * PIXEL,
-        PIXEL,
-        PIXEL
-      );
+      rect(x * PIXEL, y * PIXEL, PIXEL, PIXEL);  //rec(positionX,posY, width,height)
     }
   }
 
@@ -89,7 +84,7 @@ function draw() {
     for (let x = 0; x < COLS; x++) {
       total += fire[y][x];
     }
-  }
+  } 
  
   let intensity = (total/(COLS*ROWS));
 
