@@ -1,7 +1,7 @@
 .moving{
     font-family: "Cormorant Garamond", sans-serif;
     background-color: rgb(191, 201, 230);
-    color:rgb(0, 0, 0)
+    color:rgb(0, 0, 0);
 }
 
 .pad{
@@ -13,7 +13,7 @@
     grid-template-columns: 1fr 1fr;
     gap: 30px;
     padding: 40px;
-    background-color: rgb(0, 0, 0);
+    /* background-color: rgb(0, 0, 0); */
     
 }
 .one{
@@ -58,6 +58,28 @@ nav a{
     justify-self: end;
     overflow: hidden;
 }
+
+
+:root{
+    --fire-light: 0;
+}
+
+body{
+    background-color: rgb(
+        calc(1 + var(--fire-light) * 16),
+        calc(1 + var(--fire-light) * 12),
+        calc(2 + var(--fire-light) * 9)
+    );
+    background-image: radial-gradient(
+        ellipse 850px 700px at 75% 40vh,
+        rgba(255, 115, 25, calc(var(--fire-light) * 0.65)),
+        transparent 75%
+    );
+    background-attachment: fixed;
+}
+
+
+
 
 #fire-sketch,
 #fire-sketch canvas {
@@ -177,4 +199,37 @@ nav a{
 
 .person2 img{
     width: 400px;
+}
+
+/* the following code is for camera footage positioning */
+.fire{
+    position: relative;   /* so the video can be placed inside the box */
+}
+
+#cam{
+    position: absolute;
+    inset: 0;                  /* stretch over the whole box */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         /* fill the box without squishing */
+    transform: scaleX(-1);     /* mirror it, feels natural */
+    filter: brightness(0.6);   /* dim it so the flames pop */
+    display: none;             /* hidden until the camera works */
+}
+
+#cam.on{ display: block; }
+
+#fire-sketch{
+    position: relative;        /* keeps the flames above the video */
+}
+
+#cool-btn{
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: center;
+    background: none;
+    border: 0;
+    color: white;
+    cursor: pointer;
+    margin: 0px 0px 0px 100px;
 }

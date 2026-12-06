@@ -4,6 +4,7 @@ const ROWS = 35;
 const PIXEL = 8;
 
 let fire = [];
+let fireLight = 0;
 
 const palette = [
   [0, 0, 0],         //  index 0) fully black
@@ -81,4 +82,16 @@ function draw() {
       );
     }
   }
+
+    // average heat of the whole grid -> 0..1
+  let total = 0;
+  for (let y = 0; y < ROWS; y++) {
+    for (let x = 0; x < COLS; x++) {
+      total += fire[y][x];
+    }
+  }
+  let intensity = constrain((total / (COLS * ROWS)) / 1.5, 0, 1);
+
+  fireLight = lerp(fireLight, intensity, 0.35);   // smooths the jitter a bit
+  document.documentElement.style.setProperty("--fire-light", fireLight);
 }
