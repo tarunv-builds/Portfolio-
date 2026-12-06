@@ -67,7 +67,7 @@ function draw() {
       let value = floor(fire[y][x]);
 
       value = constrain(value, 0, 7);
-      if(value == 0){continue;}
+      if(value == 0){continue;}    //so that it doesnt draw any dark pixels, we can look into the background
 
       let c = palette[value];
 
@@ -90,8 +90,9 @@ function draw() {
       total += fire[y][x];
     }
   }
-  let intensity = constrain((total / (COLS * ROWS)) / 1.5, 0, 1);
+ 
+  let intensity = (total/(COLS*ROWS));
 
-  fireLight = lerp(fireLight, intensity, 0.35);   // smooths the jitter a bit
-  document.documentElement.style.setProperty("--fire-light", fireLight);
+ 
+  document.documentElement.style.setProperty("--fire-light", intensity);
 }

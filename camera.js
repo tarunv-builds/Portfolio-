@@ -10,6 +10,12 @@ btn.addEventListener("click", () => {
     })
     .catch(err => {
       btn.textContent = "Camera blocked :(";
-      console.log("Camera not available:", err);
+      console.log("Camera not available, displayed camera blocked text..", err);
     });
+});
+
+
+
+window.addEventListener("scroll", () => {
+  console.log(window.scrollY);   // how many px scrolled from top
 });
