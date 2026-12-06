@@ -1,0 +1,134 @@
+.moving{
+    font-family: "Cormorant Garamond", sans-serif;
+    background-color: rgb(191, 201, 230);
+    color:rgb(0, 0, 0)
+}
+
+.pad{
+    padding:4px;
+    margin:40px;
+}
+.home{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 40px;
+    background-color: rgb(0, 0, 0);
+    
+}
+.one{
+    grid-column: 1;
+    grid-row: 1;
+    
+}
+nav a{
+    color: rgb(212, 212, 212);
+}
+*{
+    font-family:Arial, Helvetica, sans-serif;
+}
+/* .fire{
+    grid-column: 2;
+    grid-row: 1;
+    border: 1px solid #49301c;
+    padding: 15px;
+    background: #080604;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+#fire-sketch canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+} */
+
+
+
+
+.fire{
+    grid-column: 2;
+    grid-row: 1;
+    padding: 0;
+    background: #080604 url("foss.png") center / cover no-repeat;
+    aspect-ratio: 50 / 35;   /* same ratio as COLS x ROWS */
+    max-width: 400px;
+    justify-self: end;
+    overflow: hidden;
+}
+
+#fire-sketch,
+#fire-sketch canvas {
+    display: block;
+    
+    width: 100% !important;
+    
+    height: 100% !important;
+    image-rendering: pixelated;
+}
+
+.boxs{
+    display: grid;
+    grid-template-columns: 1fr 1fr;  
+    gap: 5px;
+    
+                           
+}
+
+.box{
+    border: 1px solid rgb(168, 164, 164);           
+    padding: 20px;                    
+    color: white;
+    text-decoration: none;  
+    font-size: 12px;  
+    margin: 9px;  
+    border-radius: 4px;
+    background-color: rgb(108, 99, 128);     
+}
+
+#contact-part h2{
+    padding:8px;
+    margin: 20px;
+    font-family: fantasy;
+    font-size: 40px;
+}
+/* .boxes {
+    padding:4px;
+    margin: 4px;
+} */
+
+
+#refrences-part{
+    padding: 40px;
+}
+
+.people{
+    display: grid;
+    /* grid-template-columns: 1fr 1fr;   
+    gap: 20px; */
+}
+
+.person2{
+    padding: 20px;
+    border-radius: 12px;
+    background: rgb(20, 20, 20);
+    margin:40px;
+}
+
+.person1{
+    padding: 20px;
+    border-radius: 12px;
+    background: rgb(20, 20, 20);
+}
+
+.person img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;      /* crops the photo to fit instead of squishing it */
+    border-radius: 8px;
+}
+#codingtrain{
+    width:400px;
+}
