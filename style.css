@@ -5,8 +5,10 @@
 }
 
 .pad{
-    padding:4px;
-    margin:40px;
+    padding:100px;
+    margin:100px;
+    background-color: rgba(88, 97, 35, 0.292);
+    border-radius: 10px;
 }
 .home{
     display: grid;
@@ -20,6 +22,9 @@
     grid-column: 1;
     grid-row: 1;
     
+}
+.one p{
+    font-size: larger;
 }
 nav a{
     color: rgb(212, 212, 212);
@@ -106,7 +111,7 @@ body::before{
 
 #contact-part h2{
     padding:8px;
-    margin: 20px;
+    margin: 50px 50px 50px 0px;    /*top, right, bottom, left */
     font-family: fantasy;
     font-size: 40px;
 }
@@ -226,4 +231,17 @@ body::before{
     color: white;
     cursor: pointer;
     margin: 0px 0px 0px 100px;
+}
+
+
+#sad-part{
+    padding: 40px;
+}
+
+
+.sad-card p{
+    max-width: 800px;      /* keeps lines a comfortable reading length */
+    line-height: 1.7;
+    font-size: 16px;
+    color: rgb(212, 212, 212);
 }
